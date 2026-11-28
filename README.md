@@ -70,6 +70,11 @@ src/
 
 # Лицензия
 
-Учебный проект курса JavaRush, Модуль 1 — Java Syntax. Занятие №25
+Учебный проект курса JavaRush, Модуль 1 — Java Syntax.
 
+Автор:
+Валерий Павлочев
+Java Developer | AI Native Engineer
 30.07.2026 гг. Москва.
+
+
