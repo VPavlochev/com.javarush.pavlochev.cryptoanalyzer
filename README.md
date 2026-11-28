@@ -15,16 +15,18 @@ CryptoAnalyzer — Шифр Цезаря
 
 ## Структура проекта
 
-
-src/com/javarush/pavlochev/cryptoanalyzer/
+src/
+└── com/
+└── javarush/
+└── pavlochev/
+└── cryptoanalyzer/
 ├── Main.java — точка входа, консольное меню
 ├── cipher/
 │ └── CaesarCipher.java — логика шифра Цезаря
 ├── io/
 │ └── FileManager.java — работа с файлами (NIO)
 └── util/
-── Validator.java — валидация входных данных
-
+└── Validator.java — валидация входных данных
 
 # Запуск
 
