@@ -13,7 +13,8 @@ CryptoAnalyzer — Шифр Цезаря
 - Java NIO (потоковая обработка файлов)
 - UTF-8 кодировка
 
-# Структура проекта
+## Структура проекта
+
 
 src/com/javarush/pavlochev/cryptoanalyzer/
 ├── Main.java — точка входа, консольное меню
